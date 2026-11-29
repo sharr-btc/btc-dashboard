@@ -1,7 +1,7 @@
 {
   "price": {
-    "usd": 60430,
-    "change_24h_pct": 1.8811004747170421,
+    "usd": 60199,
+    "change_24h_pct": 1.5893289858466058,
     "source": "CoinGecko"
   },
   "fng": {
@@ -11,20 +11,20 @@
     "source": "Alternative.me"
   },
   "network": {
-    "height": 978109,
+    "height": 978113,
     "difficulty": 145088938867954.3,
-    "hashrate_ehs": 998.6990238604263,
+    "hashrate_ehs": 994.5368493290784,
     "last_retarget_pct": 7.61371412391162,
-    "next_retarget_est_pct": -9.048027438587258,
-    "blocks_to_retarget": 1667,
+    "next_retarget_est_pct": -8.933322935127253,
+    "blocks_to_retarget": 1663,
     "source": "mempool.space"
   },
   "stablecoins": {
-    "total_usd": 280765378231.8,
-    "change_7d_usd": -1653757477.2000122,
-    "change_7d_pct": -0.5855684931009832,
-    "change_30d_usd": -16440541724.200012,
-    "change_30d_pct": -5.531700622462016,
+    "total_usd": 280762632324.82,
+    "change_7d_usd": -1656503384.1799927,
+    "change_7d_pct": -0.5865407738825553,
+    "change_30d_usd": -16443287631.179993,
+    "change_30d_pct": -5.532624529691181,
     "source": "DefiLlama"
   },
   "macro": {
@@ -77,10 +77,10 @@
     "generated": "2026-11-29"
   },
   "derivs": {
-    "funding_8h_pct": 0.006681372286760001,
-    "oi_btc": 32098.44950000015,
+    "funding_8h_pct": 0.00668526172529,
+    "oi_btc": 31953.97680000016,
     "exchange": "OKX BTC-USDT-SWAP",
-    "oi_usd": 1939709303.2850091
+    "oi_usd": 1923597449.3832097
   },
   "series": {
     "price": [
@@ -442,7 +442,7 @@
       ],
       [
         "2026-11-29",
-        60419
+        60196
       ]
     ],
     "fng": [
@@ -2126,14 +2126,14 @@
       ],
       [
         "2026-11-29",
-        1.94
+        1.92
       ]
     ]
   },
   "supply": {
-    "circulating": 20119093.75,
+    "circulating": 20119106.25,
     "daily_issuance": 450.0,
-    "annual_inflation_pct": 0.8163886606473018,
+    "annual_inflation_pct": 0.8163881534250559,
     "note": "calculated from block height"
   },
   "manual": {
@@ -2427,6 +2427,6 @@
     },
     "difficulty_trend": "RISING"
   },
-  "updated_utc": "2026-11-29T19:53:51Z",
+  "updated_utc": "2026-11-29T20:49:44Z",
   "errors": {}
 }
