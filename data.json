@@ -1,30 +1,30 @@
 {
   "price": {
-    "usd": 59387,
-    "change_24h_pct": -0.6604673174664499,
+    "usd": 59205,
+    "change_24h_pct": -1.1377337347561922,
     "source": "CoinGecko"
   },
   "fng": {
-    "value": 10,
+    "value": 11,
     "label": "Extreme Fear",
-    "previous": 12,
+    "previous": 10,
     "source": "Alternative.me"
   },
   "network": {
-    "height": 977996,
+    "height": 978004,
     "difficulty": 145088938867954.3,
-    "hashrate_ehs": 1010.5836578962129,
+    "hashrate_ehs": 1006.424759848427,
     "last_retarget_pct": 7.61371412391162,
-    "next_retarget_est_pct": -6.0442004728333165,
-    "blocks_to_retarget": 1780,
+    "next_retarget_est_pct": -6.518952882435302,
+    "blocks_to_retarget": 1772,
     "source": "mempool.space"
   },
   "stablecoins": {
-    "total_usd": 281318874610.01,
-    "change_7d_usd": -1116734703.9899902,
-    "change_7d_pct": -0.39539444289705394,
-    "change_30d_usd": -16225913454.98999,
-    "change_30d_pct": -5.453267577130394,
+    "total_usd": 281317379457.96,
+    "change_7d_usd": -1118229856.039978,
+    "change_7d_pct": -0.3959238209218786,
+    "change_30d_usd": -16227408607.039978,
+    "change_30d_pct": -5.45377007359814,
     "source": "DefiLlama"
   },
   "macro": {
@@ -74,20 +74,16 @@
       }
     ],
     "warnings": [],
-    "generated": "2026-11-28"
+    "generated": "2026-11-29"
   },
   "derivs": {
-    "funding_8h_pct": 0.00574336866649,
-    "oi_btc": 32433.612000000132,
+    "funding_8h_pct": 0.00462674268223,
+    "oi_btc": 32498.48970000015,
     "exchange": "OKX BTC-USDT-SWAP",
-    "oi_usd": 1926134915.8440077
+    "oi_usd": 1924073082.688509
   },
   "series": {
     "price": [
-      [
-        "2026-08-31",
-        77658
-      ],
       [
         "2026-09-01",
         78553
@@ -442,14 +438,14 @@
       ],
       [
         "2026-11-28",
-        59398
+        59872
+      ],
+      [
+        "2026-11-29",
+        59203
       ]
     ],
     "fng": [
-      [
-        "2026-08-31",
-        62
-      ],
       [
         "2026-09-01",
         69
@@ -805,13 +801,13 @@
       [
         "2026-11-28",
         10
+      ],
+      [
+        "2026-11-29",
+        11
       ]
     ],
     "hashrate": [
-      [
-        "2026-09-04",
-        922
-      ],
       [
         "2026-09-05",
         934
@@ -1151,6 +1147,10 @@
       [
         "2026-11-28",
         1028
+      ],
+      [
+        "2026-11-29",
+        1006
       ]
     ],
     "stablecoins": [
@@ -2069,6 +2069,10 @@
       [
         "2026-11-28",
         0.0057
+      ],
+      [
+        "2026-11-29",
+        0.0046
       ]
     ],
     "oi_usd": [
@@ -2119,13 +2123,17 @@
       [
         "2026-11-28",
         1.93
+      ],
+      [
+        "2026-11-29",
+        1.92
       ]
     ]
   },
   "supply": {
-    "circulating": 20118740.625,
+    "circulating": 20118765.625,
     "daily_issuance": 450.0,
-    "annual_inflation_pct": 0.8164029899361556,
+    "annual_inflation_pct": 0.8164019754566826,
     "note": "calculated from block height"
   },
   "manual": {
@@ -2419,6 +2427,6 @@
     },
     "difficulty_trend": "RISING"
   },
-  "updated_utc": "2026-11-28T23:40:49Z",
+  "updated_utc": "2026-11-29T01:03:05Z",
   "errors": {}
 }
