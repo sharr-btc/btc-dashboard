@@ -1,7 +1,7 @@
 {
   "price": {
-    "usd": 60013,
-    "change_24h_pct": 0.9124988751522654,
+    "usd": 59496,
+    "change_24h_pct": 1.2800328070624543,
     "source": "CoinGecko"
   },
   "fng": {
@@ -11,20 +11,20 @@
     "source": "Alternative.me"
   },
   "network": {
-    "height": 978161,
+    "height": 978170,
     "difficulty": 145088938867954.3,
-    "hashrate_ehs": 991.2052799455898,
+    "hashrate_ehs": 982.1977369226337,
     "last_retarget_pct": 7.61371412391162,
-    "next_retarget_est_pct": -11.28645700498101,
-    "blocks_to_retarget": 1615,
+    "next_retarget_est_pct": -12.385141975007752,
+    "blocks_to_retarget": 1606,
     "source": "mempool.space"
   },
   "stablecoins": {
-    "total_usd": 280422689032.5,
-    "change_7d_usd": -2245225448.5,
-    "change_7d_pct": -0.7942979494586099,
-    "change_30d_usd": -16088329053.5,
-    "change_30d_pct": -5.42587899679119,
+    "total_usd": 280405445603.18,
+    "change_7d_usd": -2262468877.8200073,
+    "change_7d_pct": -0.8003981923360752,
+    "change_30d_usd": -16105572482.820007,
+    "change_30d_pct": -5.431694439816314,
     "source": "DefiLlama"
   },
   "macro": {
@@ -77,10 +77,10 @@
     "generated": "2026-11-30"
   },
   "derivs": {
-    "funding_8h_pct": 0.00436447498774,
-    "oi_btc": 32027.87270000012,
+    "funding_8h_pct": 0.00483322510886,
+    "oi_btc": 32337.150400000115,
     "exchange": "OKX BTC-USDT-SWAP",
-    "oi_usd": 1922088724.3451073
+    "oi_usd": 1923931100.198407
   },
   "series": {
     "price": [
@@ -442,7 +442,7 @@
       ],
       [
         "2026-11-30",
-        60007
+        59481
       ]
     ],
     "fng": [
@@ -2076,7 +2076,7 @@
       ],
       [
         "2026-11-30",
-        0.0044
+        0.0048
       ]
     ],
     "oi_usd": [
@@ -2139,9 +2139,9 @@
     ]
   },
   "supply": {
-    "circulating": 20119256.25,
+    "circulating": 20119284.375,
     "daily_issuance": 450.0,
-    "annual_inflation_pct": 0.8163820668072659,
+    "annual_inflation_pct": 0.8163809255765341,
     "note": "calculated from block height"
   },
   "manual": {
@@ -2435,6 +2435,6 @@
     },
     "difficulty_trend": "RISING"
   },
-  "updated_utc": "2026-11-30T06:15:07Z",
+  "updated_utc": "2026-11-30T08:44:54Z",
   "errors": {}
 }
