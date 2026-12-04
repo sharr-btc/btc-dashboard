@@ -1,7 +1,7 @@
 {
   "price": {
-    "usd": 51413,
-    "change_24h_pct": -2.6421757557461882,
+    "usd": 51150,
+    "change_24h_pct": -6.859614100911513,
     "source": "CoinGecko"
   },
   "fng": {
@@ -11,12 +11,12 @@
     "source": "Alternative.me"
   },
   "network": {
-    "height": 978759,
+    "height": 978761,
     "difficulty": 145088938867954.3,
-    "hashrate_ehs": 977.6839654128983,
+    "hashrate_ehs": 976.1718453926001,
     "last_retarget_pct": 7.61371412391162,
-    "next_retarget_est_pct": -6.2668426767065295,
-    "blocks_to_retarget": 1017,
+    "next_retarget_est_pct": -6.604630931390432,
+    "blocks_to_retarget": 1015,
     "source": "mempool.space"
   },
   "stablecoins": {
@@ -77,10 +77,10 @@
     "generated": "2026-12-04"
   },
   "derivs": {
-    "funding_8h_pct": 0.00742323058476,
-    "oi_btc": 37036.0248000002,
+    "funding_8h_pct": 0.0075982525699,
+    "oi_btc": 36881.03040000019,
     "exchange": "OKX BTC-USDT-SWAP",
-    "oi_usd": 1904133143.0424104
+    "oi_usd": 1886464704.9600098
   },
   "series": {
     "price": [
@@ -442,7 +442,7 @@
       ],
       [
         "2026-12-04",
-        51413
+        51150
       ]
     ],
     "fng": [
@@ -2084,7 +2084,7 @@
       ],
       [
         "2026-12-04",
-        0.0074
+        0.0076
       ]
     ],
     "oi_usd": [
@@ -2158,14 +2158,14 @@
       ],
       [
         "2026-12-04",
-        1.9
+        1.89
       ]
     ]
   },
   "supply": {
-    "circulating": 20121125.0,
+    "circulating": 20121131.25,
     "daily_issuance": 450.0,
-    "annual_inflation_pct": 0.8163062453018904,
+    "annual_inflation_pct": 0.8163059917418907,
     "note": "calculated from block height"
   },
   "manual": {
@@ -2459,6 +2459,6 @@
     },
     "difficulty_trend": "RISING"
   },
-  "updated_utc": "2026-12-04T15:06:00Z",
+  "updated_utc": "2026-12-04T16:06:01Z",
   "errors": {}
 }
