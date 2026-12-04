@@ -1,7 +1,7 @@
 {
   "price": {
-    "usd": 48938,
-    "change_24h_pct": -5.603426893791838,
+    "usd": 48356,
+    "change_24h_pct": -6.046429342707895,
     "source": "CoinGecko"
   },
   "fng": {
@@ -11,20 +11,20 @@
     "source": "Alternative.me"
   },
   "network": {
-    "height": 978778,
+    "height": 978787,
     "difficulty": 145088938867954.3,
-    "hashrate_ehs": 966.5481078897404,
+    "hashrate_ehs": 973.0401628874246,
     "last_retarget_pct": 7.61371412391162,
-    "next_retarget_est_pct": -6.56662133043997,
-    "blocks_to_retarget": 998,
+    "next_retarget_est_pct": -6.316497743728222,
+    "blocks_to_retarget": 989,
     "source": "mempool.space"
   },
   "stablecoins": {
-    "total_usd": 279497419843.39,
-    "change_7d_usd": -1555161297.6099854,
-    "change_7d_pct": -0.5533346433953522,
-    "change_30d_usd": -13070595244.609985,
-    "change_30d_pct": -4.467540732598042,
+    "total_usd": 279498571731.32,
+    "change_7d_usd": -1554009409.6799927,
+    "change_7d_pct": -0.5529247955564474,
+    "change_30d_usd": -13069443356.679993,
+    "change_30d_pct": -4.467147016309662,
     "source": "DefiLlama"
   },
   "macro": {
@@ -78,9 +78,9 @@
   },
   "derivs": {
     "funding_8h_pct": 0.01,
-    "oi_btc": 38008.42290000021,
+    "oi_btc": 37856.01910000021,
     "exchange": "OKX BTC-USDT-SWAP",
-    "oi_usd": 1860056199.8802102
+    "oi_usd": 1830565659.59961
   },
   "series": {
     "price": [
@@ -442,7 +442,7 @@
       ],
       [
         "2026-12-04",
-        49007
+        48317
       ]
     ],
     "fng": [
@@ -2158,14 +2158,14 @@
       ],
       [
         "2026-12-04",
-        1.86
+        1.83
       ]
     ]
   },
   "supply": {
-    "circulating": 20121184.375,
+    "circulating": 20121212.5,
     "daily_issuance": 450.0,
-    "annual_inflation_pct": 0.8163038364882534,
+    "annual_inflation_pct": 0.8163026954762294,
     "note": "calculated from block height"
   },
   "manual": {
@@ -2459,6 +2459,6 @@
     },
     "difficulty_trend": "RISING"
   },
-  "updated_utc": "2026-12-04T19:03:34Z",
+  "updated_utc": "2026-12-04T20:10:32Z",
   "errors": {}
 }
