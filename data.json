@@ -1,30 +1,30 @@
 {
   "price": {
-    "usd": 45178,
-    "change_24h_pct": -14.953423535595753,
+    "usd": 44513,
+    "change_24h_pct": -15.944405868209365,
     "source": "CoinGecko"
   },
   "fng": {
-    "value": 6,
+    "value": 9,
     "label": "Extreme Fear",
-    "previous": 13,
+    "previous": 6,
     "source": "Alternative.me"
   },
   "network": {
-    "height": 978806,
+    "height": 978814,
     "difficulty": 145088938867954.3,
-    "hashrate_ehs": 967.8034928173433,
+    "hashrate_ehs": 964.3638150269511,
     "last_retarget_pct": 7.61371412391162,
-    "next_retarget_est_pct": -6.495733365483803,
-    "blocks_to_retarget": 970,
+    "next_retarget_est_pct": -6.49359857834817,
+    "blocks_to_retarget": 962,
     "source": "mempool.space"
   },
   "stablecoins": {
-    "total_usd": 279398335770.67,
-    "change_7d_usd": -1654245370.330017,
-    "change_7d_pct": -0.5885892823379217,
-    "change_30d_usd": -13169679317.330017,
-    "change_30d_pct": -4.501407754148647,
+    "total_usd": 278940954070.5,
+    "change_7d_usd": -2376457932.5,
+    "change_7d_pct": -0.8447603422694138,
+    "change_30d_usd": -13142297784.5,
+    "change_30d_pct": -4.499504062980058,
     "source": "DefiLlama"
   },
   "macro": {
@@ -49,12 +49,6 @@
   "calendar": {
     "events": [
       {
-        "name": "Jobs Report (NFP)",
-        "next": "2026-12-04",
-        "prev": "2026-11-06",
-        "source": "FRED"
-      },
-      {
         "name": "FOMC Rate Decision",
         "next": "2026-12-09",
         "prev": "2026-10-28",
@@ -71,23 +65,25 @@
         "next": "2026-12-23",
         "prev": "2026-11-25",
         "source": "FRED"
+      },
+      {
+        "name": "Jobs Report (NFP)",
+        "next": null,
+        "prev": "2026-12-04",
+        "source": "FRED"
       }
     ],
     "warnings": [],
-    "generated": "2026-12-04"
+    "generated": "2026-12-05"
   },
   "derivs": {
-    "funding_8h_pct": -0.00071147326556,
-    "oi_btc": 33219.834800000106,
+    "funding_8h_pct": -0.00225831815926,
+    "oi_btc": 33128.557700000114,
     "exchange": "OKX BTC-USDT-SWAP",
-    "oi_usd": 1500805696.5944047
+    "oi_usd": 1474651488.900105
   },
   "series": {
     "price": [
-      [
-        "2026-09-06",
-        79822
-      ],
       [
         "2026-09-07",
         80329
@@ -442,14 +438,14 @@
       ],
       [
         "2026-12-04",
-        45118
+        52886
+      ],
+      [
+        "2026-12-05",
+        44490
       ]
     ],
     "fng": [
-      [
-        "2026-09-06",
-        73
-      ],
       [
         "2026-09-07",
         71
@@ -805,13 +801,13 @@
       [
         "2026-12-04",
         6
+      ],
+      [
+        "2026-12-05",
+        9
       ]
     ],
     "hashrate": [
-      [
-        "2026-09-11",
-        923
-      ],
       [
         "2026-09-12",
         939
@@ -1147,13 +1143,13 @@
       [
         "2026-12-04",
         973
+      ],
+      [
+        "2026-12-05",
+        968
       ]
     ],
     "stablecoins": [
-      [
-        "2026-09-05",
-        299.7
-      ],
       [
         "2026-09-06",
         299.8
@@ -1512,7 +1508,11 @@
       ],
       [
         "2026-12-04",
-        279.4
+        279.5
+      ],
+      [
+        "2026-12-05",
+        278.9
       ]
     ],
     "y10": [
@@ -2085,6 +2085,10 @@
       [
         "2026-12-04",
         -0.0007
+      ],
+      [
+        "2026-12-05",
+        -0.0023
       ]
     ],
     "oi_usd": [
@@ -2159,13 +2163,17 @@
       [
         "2026-12-04",
         1.5
+      ],
+      [
+        "2026-12-05",
+        1.47
       ]
     ]
   },
   "supply": {
-    "circulating": 20121271.875,
+    "circulating": 20121296.875,
     "daily_issuance": 450.0,
-    "annual_inflation_pct": 0.8163002866835425,
+    "annual_inflation_pct": 0.8162992724592958,
     "note": "calculated from block height"
   },
   "manual": {
@@ -2459,6 +2467,6 @@
     },
     "difficulty_trend": "RISING"
   },
-  "updated_utc": "2026-12-04T23:54:45Z",
+  "updated_utc": "2026-12-05T01:20:05Z",
   "errors": {}
 }
