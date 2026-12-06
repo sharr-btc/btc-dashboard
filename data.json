@@ -1,7 +1,7 @@
 {
   "price": {
-    "usd": 46779,
-    "change_24h_pct": 12.386089452068166,
+    "usd": 46045,
+    "change_24h_pct": 8.945203297945328,
     "source": "CoinGecko"
   },
   "fng": {
@@ -11,14 +11,13 @@
     "source": "Alternative.me"
   },
   "network": {
-    "height": 979007,
+    "height": 979020,
     "difficulty": 145088938867954.3,
-    "hashrate_ehs": 970.9645235614613,
+    "hashrate_ehs": 976.1096377463048,
     "last_retarget_pct": 7.61371412391162,
-    "next_retarget_est_pct": -6.525839588454052,
-    "blocks_to_retarget": 769,
-    "source": "mempool.space",
-    "stale": true
+    "next_retarget_est_pct": -6.475860611207329,
+    "blocks_to_retarget": 756,
+    "source": "mempool.space"
   },
   "stablecoins": {
     "total_usd": 278071153546.89,
@@ -78,10 +77,10 @@
     "generated": "2026-12-06"
   },
   "derivs": {
-    "funding_8h_pct": -0.008455613636649999,
-    "oi_btc": 30968.025100000086,
+    "funding_8h_pct": -0.00724139128061,
+    "oi_btc": 30448.80840000009,
     "exchange": "OKX BTC-USDT-SWAP",
-    "oi_usd": 1448653246.152904
+    "oi_usd": 1402015382.7780042
   },
   "series": {
     "price": [
@@ -443,7 +442,7 @@
       ],
       [
         "2026-12-06",
-        46623
+        46023
       ]
     ],
     "fng": [
@@ -2093,7 +2092,7 @@
       ],
       [
         "2026-12-06",
-        -0.0085
+        -0.0072
       ]
     ],
     "oi_usd": [
@@ -2175,14 +2174,14 @@
       ],
       [
         "2026-12-06",
-        1.45
+        1.4
       ]
     ]
   },
   "supply": {
-    "circulating": 20121900.0,
+    "circulating": 20121940.625,
     "daily_issuance": 450.0,
-    "annual_inflation_pct": 0.8162748050631401,
+    "annual_inflation_pct": 0.8162731570529121,
     "note": "calculated from block height"
   },
   "manual": {
@@ -2476,9 +2475,6 @@
     },
     "difficulty_trend": "RISING"
   },
-  "updated_utc": "2026-12-06T13:20:52Z",
-  "errors": {
-    "network": "URLError: <urlopen error [Errno 101] Network is unreachable>",
-    "series_hashrate": "URLError: <urlopen error [Errno 101] Network is unreachable>"
-  }
+  "updated_utc": "2026-12-06T14:00:48Z",
+  "errors": {}
 }
