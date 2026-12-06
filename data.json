@@ -1,7 +1,7 @@
 {
   "price": {
-    "usd": 45094,
-    "change_24h_pct": 2.982448641209206,
+    "usd": 46779,
+    "change_24h_pct": 12.386089452068166,
     "source": "CoinGecko"
   },
   "fng": {
@@ -17,21 +17,22 @@
     "last_retarget_pct": 7.61371412391162,
     "next_retarget_est_pct": -6.525839588454052,
     "blocks_to_retarget": 769,
-    "source": "mempool.space"
+    "source": "mempool.space",
+    "stale": true
   },
   "stablecoins": {
-    "total_usd": 278074720102.02,
-    "change_7d_usd": -2675045070.9799805,
-    "change_7d_pct": -0.9528218373866132,
-    "change_30d_usd": -13003299228.97998,
-    "change_30d_pct": -4.46728999285695,
+    "total_usd": 278071153546.89,
+    "change_7d_usd": -2678611626.1099854,
+    "change_7d_pct": -0.9540922053699336,
+    "change_30d_usd": -13006865784.109985,
+    "change_30d_pct": -4.468515284666411,
     "source": "DefiLlama"
   },
   "macro": {
     "fed_change_6m_pp": 0.25,
     "fed_upper": 4.0,
     "fed_lower": 3.75,
-    "fed_date": "2026-12-05",
+    "fed_date": "2026-12-06",
     "us10y": 5.08,
     "us10y_date": "2026-12-03",
     "cpi_mom_pct": 0.3502845690429357,
@@ -77,10 +78,10 @@
     "generated": "2026-12-06"
   },
   "derivs": {
-    "funding_8h_pct": -0.0080988419423,
-    "oi_btc": 32554.523600000084,
+    "funding_8h_pct": -0.008455613636649999,
+    "oi_btc": 30968.025100000086,
     "exchange": "OKX BTC-USDT-SWAP",
-    "oi_usd": 1468013687.2184038
+    "oi_usd": 1448653246.152904
   },
   "series": {
     "price": [
@@ -442,7 +443,7 @@
       ],
       [
         "2026-12-06",
-        45105
+        46623
       ]
     ],
     "fng": [
@@ -2092,7 +2093,7 @@
       ],
       [
         "2026-12-06",
-        -0.0081
+        -0.0085
       ]
     ],
     "oi_usd": [
@@ -2174,7 +2175,7 @@
       ],
       [
         "2026-12-06",
-        1.47
+        1.45
       ]
     ]
   },
@@ -2475,6 +2476,9 @@
     },
     "difficulty_trend": "RISING"
   },
-  "updated_utc": "2026-12-06T11:48:43Z",
-  "errors": {}
+  "updated_utc": "2026-12-06T13:20:52Z",
+  "errors": {
+    "network": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+    "series_hashrate": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+  }
 }
