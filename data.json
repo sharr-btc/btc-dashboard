@@ -1,7 +1,7 @@
 {
   "price": {
-    "usd": 46723,
-    "change_24h_pct": 9.085182524382944,
+    "usd": 46508,
+    "change_24h_pct": 3.872753056940826,
     "source": "CoinGecko"
   },
   "fng": {
@@ -11,20 +11,20 @@
     "source": "Alternative.me"
   },
   "network": {
-    "height": 979033,
+    "height": 979037,
     "difficulty": 145088938867954.3,
-    "hashrate_ehs": 968.2584987061665,
+    "hashrate_ehs": 970.6974407590371,
     "last_retarget_pct": 7.61371412391162,
-    "next_retarget_est_pct": -6.665641014370117,
-    "blocks_to_retarget": 743,
+    "next_retarget_est_pct": -6.76829587083737,
+    "blocks_to_retarget": 739,
     "source": "mempool.space"
   },
   "stablecoins": {
-    "total_usd": 278067963442.66,
-    "change_7d_usd": -2681801730.340027,
-    "change_7d_pct": -0.9552284856542912,
-    "change_30d_usd": -13010055888.340027,
-    "change_30d_pct": -4.469611246579775,
+    "total_usd": 278115312628.58,
+    "change_7d_usd": -2634452544.419983,
+    "change_7d_pct": -0.9383632227783394,
+    "change_30d_usd": -12962706702.419983,
+    "change_30d_pct": -4.453344409932724,
     "source": "DefiLlama"
   },
   "macro": {
@@ -77,10 +77,10 @@
     "generated": "2026-12-06"
   },
   "derivs": {
-    "funding_8h_pct": -0.0054242413775,
-    "oi_btc": 30690.9542000001,
+    "funding_8h_pct": -0.006638306722299999,
+    "oi_btc": 30688.813700000108,
     "exchange": "OKX BTC-USDT-SWAP",
-    "oi_usd": 1433973453.0866046
+    "oi_usd": 1427275347.5596051
   },
   "series": {
     "price": [
@@ -442,7 +442,7 @@
       ],
       [
         "2026-12-06",
-        46707
+        46492
       ]
     ],
     "fng": [
@@ -2092,7 +2092,7 @@
       ],
       [
         "2026-12-06",
-        -0.0054
+        -0.0066
       ]
     ],
     "oi_usd": [
@@ -2179,9 +2179,9 @@
     ]
   },
   "supply": {
-    "circulating": 20121981.25,
+    "circulating": 20121993.75,
     "daily_issuance": 450.0,
-    "annual_inflation_pct": 0.8162715090493388,
+    "annual_inflation_pct": 0.8162710019726549,
     "note": "calculated from block height"
   },
   "manual": {
@@ -2475,6 +2475,6 @@
     },
     "difficulty_trend": "RISING"
   },
-  "updated_utc": "2026-12-06T16:47:14Z",
+  "updated_utc": "2026-12-06T17:45:13Z",
   "errors": {}
 }
