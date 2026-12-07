@@ -1,7 +1,7 @@
 {
   "price": {
-    "usd": 48322,
-    "change_24h_pct": 10.04499982602986,
+    "usd": 47943,
+    "change_24h_pct": 7.066678185599335,
     "source": "CoinGecko"
   },
   "fng": {
@@ -11,20 +11,20 @@
     "source": "Alternative.me"
   },
   "network": {
-    "height": 979135,
+    "height": 979149,
     "difficulty": 145088938867954.3,
-    "hashrate_ehs": 983.6268388844709,
+    "hashrate_ehs": 992.0168448490999,
     "last_retarget_pct": 7.61371412391162,
-    "next_retarget_est_pct": -5.796654959710256,
-    "blocks_to_retarget": 641,
+    "next_retarget_est_pct": -5.443677764752031,
+    "blocks_to_retarget": 627,
     "source": "mempool.space"
   },
   "stablecoins": {
-    "total_usd": 278574509636.9,
-    "change_7d_usd": -1819986976.0999756,
-    "change_7d_pct": -0.6490808479069111,
-    "change_30d_usd": -11606326601.099976,
-    "change_30d_pct": -3.999687488522061,
+    "total_usd": 278577649473.27,
+    "change_7d_usd": -1816847139.7299805,
+    "change_7d_pct": -0.6479610554687846,
+    "change_30d_usd": -11603186764.72998,
+    "change_30d_pct": -3.998605461048882,
     "source": "DefiLlama"
   },
   "macro": {
@@ -77,10 +77,10 @@
     "generated": "2026-12-07"
   },
   "derivs": {
-    "funding_8h_pct": -0.01001012265301,
-    "oi_btc": 34345.54500000011,
+    "funding_8h_pct": -0.00930789375134,
+    "oi_btc": 34784.50460000012,
     "exchange": "OKX BTC-USDT-SWAP",
-    "oi_usd": 1659645425.4900053
+    "oi_usd": 1667673504.0378056
   },
   "series": {
     "price": [
@@ -442,7 +442,7 @@
       ],
       [
         "2026-12-07",
-        48324
+        47954
       ]
     ],
     "fng": [
@@ -2096,7 +2096,7 @@
       ],
       [
         "2026-12-07",
-        -0.01
+        -0.0093
       ]
     ],
     "oi_usd": [
@@ -2182,14 +2182,14 @@
       ],
       [
         "2026-12-07",
-        1.66
+        1.67
       ]
     ]
   },
   "supply": {
-    "circulating": 20122300.0,
+    "circulating": 20122343.75,
     "daily_issuance": 450.0,
-    "annual_inflation_pct": 0.816258578790695,
+    "annual_inflation_pct": 0.816256804081284,
     "note": "calculated from block height"
   },
   "manual": {
@@ -2454,7 +2454,7 @@
   "rules": {
     "fng_zone": "EXTREME FEAR",
     "stablecoin_trend": "CONTRACTING",
-    "funding_zone": "SHORTS CROWDED",
+    "funding_zone": "NEUTRAL",
     "us10y_zone": "ABOVE 5%",
     "macro": {
       "score": -3,
@@ -2483,6 +2483,6 @@
     },
     "difficulty_trend": "RISING"
   },
-  "updated_utc": "2026-12-07T08:44:10Z",
+  "updated_utc": "2026-12-07T10:17:39Z",
   "errors": {}
 }
