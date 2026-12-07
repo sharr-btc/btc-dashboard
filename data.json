@@ -1,7 +1,7 @@
 {
   "price": {
-    "usd": 47560,
-    "change_24h_pct": 1.809508915528647,
+    "usd": 47770,
+    "change_24h_pct": 2.7330033863043193,
     "source": "CoinGecko"
   },
   "fng": {
@@ -11,20 +11,20 @@
     "source": "Alternative.me"
   },
   "network": {
-    "height": 979194,
+    "height": 979202,
     "difficulty": 145088938867954.3,
-    "hashrate_ehs": 986.9248151789636,
+    "hashrate_ehs": 984.8405342483409,
     "last_retarget_pct": 7.61371412391162,
-    "next_retarget_est_pct": -6.31824161189204,
-    "blocks_to_retarget": 582,
+    "next_retarget_est_pct": -6.302656056724876,
+    "blocks_to_retarget": 574,
     "source": "mempool.space"
   },
   "stablecoins": {
-    "total_usd": 278613984745.78,
-    "change_7d_usd": -1780511867.2199707,
-    "change_7d_pct": -0.6350024300503408,
-    "change_30d_usd": -11566851492.21997,
-    "change_30d_pct": -3.986083864867317,
+    "total_usd": 278616984320.4,
+    "change_7d_usd": -1777512292.5999756,
+    "change_7d_pct": -0.6339326606161229,
+    "change_30d_usd": -11563851917.599976,
+    "change_30d_pct": -3.9850501733738044,
     "source": "DefiLlama"
   },
   "macro": {
@@ -32,8 +32,8 @@
     "fed_upper": 4.0,
     "fed_lower": 3.75,
     "fed_date": "2026-12-07",
-    "us10y": 5.08,
-    "us10y_date": "2026-12-03",
+    "us10y": 5.01,
+    "us10y_date": "2026-12-04",
     "cpi_mom_pct": 0.3502845690429357,
     "cpi_yoy_pct": null,
     "cpi_date": "2026-10-01",
@@ -77,10 +77,10 @@
     "generated": "2026-12-07"
   },
   "derivs": {
-    "funding_8h_pct": -0.00354099498742,
-    "oi_btc": 34546.73950000013,
+    "funding_8h_pct": 0.0013523171841299999,
+    "oi_btc": 34202.28960000013,
     "exchange": "OKX BTC-USDT-SWAP",
-    "oi_usd": 1643042930.620006
+    "oi_usd": 1633843374.192006
   },
   "series": {
     "price": [
@@ -442,7 +442,7 @@
       ],
       [
         "2026-12-07",
-        47573
+        47770
       ]
     ],
     "fng": [
@@ -1517,10 +1517,6 @@
     ],
     "y10": [
       [
-        "2026-06-05",
-        4.55
-      ],
-      [
         "2026-06-08",
         4.56
       ],
@@ -2011,6 +2007,10 @@
       [
         "2026-12-03",
         5.08
+      ],
+      [
+        "2026-12-04",
+        5.01
       ]
     ],
     "funding": [
@@ -2096,7 +2096,7 @@
       ],
       [
         "2026-12-07",
-        -0.0035
+        0.0014
       ]
     ],
     "oi_usd": [
@@ -2182,14 +2182,14 @@
       ],
       [
         "2026-12-07",
-        1.64
+        1.63
       ]
     ]
   },
   "supply": {
-    "circulating": 20122484.375,
+    "circulating": 20122509.375,
     "daily_issuance": 450.0,
-    "annual_inflation_pct": 0.8162510997104453,
+    "annual_inflation_pct": 0.8162500856084208,
     "note": "calculated from block height"
   },
   "manual": {
@@ -2468,7 +2468,7 @@
         },
         {
           "name": "US 10Y Yield",
-          "value": "5.08%",
+          "value": "5.01%",
           "points": -1,
           "reason": "5% နှင့်အထက်"
         },
@@ -2483,6 +2483,6 @@
     },
     "difficulty_trend": "RISING"
   },
-  "updated_utc": "2026-12-07T20:35:17Z",
+  "updated_utc": "2026-12-07T21:58:06Z",
   "errors": {}
 }
