@@ -1,7 +1,7 @@
 {
   "price": {
-    "usd": 47650,
-    "change_24h_pct": -5.994578712465033,
+    "usd": 47628,
+    "change_24h_pct": -5.963649460325101,
     "source": "CoinGecko"
   },
   "fng": {
@@ -11,20 +11,20 @@
     "source": "Alternative.me"
   },
   "network": {
-    "height": 979572,
+    "height": 979579,
     "difficulty": 145088938867954.3,
-    "hashrate_ehs": 967.9600859127588,
+    "hashrate_ehs": 963.9420453378528,
     "last_retarget_pct": 7.61371412391162,
-    "next_retarget_est_pct": -6.28513338301363,
-    "blocks_to_retarget": 204,
+    "next_retarget_est_pct": -6.450383150788785,
+    "blocks_to_retarget": 197,
     "source": "mempool.space"
   },
   "stablecoins": {
-    "total_usd": 280793548035.97,
-    "change_7d_usd": 504627377.9699707,
-    "change_7d_pct": 0.18003828934276772,
-    "change_30d_usd": -8325248364.030029,
-    "change_30d_pct": -2.87952511828803,
+    "total_usd": 280763401507.29,
+    "change_7d_usd": 474480849.289978,
+    "change_7d_pct": 0.16928277014164433,
+    "change_30d_usd": -8355394892.710022,
+    "change_30d_pct": -2.8899521569501188,
     "source": "DefiLlama"
   },
   "macro": {
@@ -77,10 +77,10 @@
     "generated": "2026-12-10"
   },
   "derivs": {
-    "funding_8h_pct": 0.00072197142792,
-    "oi_btc": 30762.8837000001,
+    "funding_8h_pct": 0.00146024090353,
+    "oi_btc": 30898.111400000114,
     "exchange": "OKX BTC-USDT-SWAP",
-    "oi_usd": 1465851408.3050048
+    "oi_usd": 1471615249.7592053
   },
   "series": {
     "price": [
@@ -442,7 +442,7 @@
       ],
       [
         "2026-12-10",
-        47631
+        47621
       ]
     ],
     "fng": [
@@ -2108,7 +2108,7 @@
       ],
       [
         "2026-12-10",
-        0.0007
+        0.0015
       ]
     ],
     "oi_usd": [
@@ -2211,9 +2211,9 @@
     ]
   },
   "supply": {
-    "circulating": 20123665.625,
+    "circulating": 20123687.5,
     "daily_issuance": 450.0,
-    "annual_inflation_pct": 0.8162031861429322,
+    "annual_inflation_pct": 0.8162022989076928,
     "note": "calculated from block height"
   },
   "manual": {
@@ -2507,6 +2507,6 @@
     },
     "difficulty_trend": "RISING"
   },
-  "updated_utc": "2026-12-10T15:43:20Z",
+  "updated_utc": "2026-12-10T17:32:22Z",
   "errors": {}
 }
