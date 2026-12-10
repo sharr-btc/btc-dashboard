@@ -1,7 +1,7 @@
 {
   "price": {
-    "usd": 47981,
-    "change_24h_pct": -3.7311233649912783,
+    "usd": 47650,
+    "change_24h_pct": -5.994578712465033,
     "source": "CoinGecko"
   },
   "fng": {
@@ -11,20 +11,20 @@
     "source": "Alternative.me"
   },
   "network": {
-    "height": 979551,
+    "height": 979572,
     "difficulty": 145088938867954.3,
-    "hashrate_ehs": 961.5589684828525,
+    "hashrate_ehs": 967.9600859127588,
     "last_retarget_pct": 7.61371412391162,
-    "next_retarget_est_pct": -6.796358886029252,
-    "blocks_to_retarget": 225,
+    "next_retarget_est_pct": -6.28513338301363,
+    "blocks_to_retarget": 204,
     "source": "mempool.space"
   },
   "stablecoins": {
-    "total_usd": 280788375023.52,
-    "change_7d_usd": 499454365.52001953,
-    "change_7d_pct": 0.17819268929628457,
-    "change_30d_usd": -8330421376.47998,
-    "change_30d_pct": -2.8813143525109046,
+    "total_usd": 280793548035.97,
+    "change_7d_usd": 504627377.9699707,
+    "change_7d_pct": 0.18003828934276772,
+    "change_30d_usd": -8325248364.030029,
+    "change_30d_pct": -2.87952511828803,
     "source": "DefiLlama"
   },
   "macro": {
@@ -34,12 +34,12 @@
     "fed_date": "2026-12-09",
     "us10y": 5.01,
     "us10y_date": "2026-12-08",
-    "cpi_mom_pct": 0.3502845690429357,
-    "cpi_yoy_pct": null,
-    "cpi_date": "2026-10-01",
-    "core_mom_pct": 0.2962560785609636,
-    "core_yoy_pct": null,
-    "core_date": "2026-10-01",
+    "cpi_mom_pct": -0.08296886297098904,
+    "cpi_yoy_pct": 3.7325072370586687,
+    "cpi_date": "2026-11-01",
+    "core_mom_pct": 0.24477787584584743,
+    "core_yoy_pct": 2.926810112281486,
+    "core_date": "2026-11-01",
     "nfp_change_k": -6.0,
     "nfp_date": "2026-11-01",
     "unemployment_pct": 4.0,
@@ -77,10 +77,10 @@
     "generated": "2026-12-10"
   },
   "derivs": {
-    "funding_8h_pct": 0.00184977060165,
-    "oi_btc": 30613.12540000011,
+    "funding_8h_pct": 0.00072197142792,
+    "oi_btc": 30762.8837000001,
     "exchange": "OKX BTC-USDT-SWAP",
-    "oi_usd": 1468848369.8174052
+    "oi_usd": 1465851408.3050048
   },
   "series": {
     "price": [
@@ -442,7 +442,7 @@
       ],
       [
         "2026-12-10",
-        48019
+        47631
       ]
     ],
     "fng": [
@@ -2108,7 +2108,7 @@
       ],
       [
         "2026-12-10",
-        0.0018
+        0.0007
       ]
     ],
     "oi_usd": [
@@ -2211,9 +2211,9 @@
     ]
   },
   "supply": {
-    "circulating": 20123600.0,
+    "circulating": 20123665.625,
     "daily_issuance": 450.0,
-    "annual_inflation_pct": 0.8162058478602238,
+    "annual_inflation_pct": 0.8162031861429322,
     "note": "calculated from block height"
   },
   "manual": {
@@ -2481,8 +2481,8 @@
     "funding_zone": "NEUTRAL",
     "us10y_zone": "ABOVE 5%",
     "macro": {
-      "score": -3,
-      "label": "BEARISH",
+      "score": -1,
+      "label": "MIXED",
       "parts": [
         {
           "name": "Fed 6 လ ပြောင်းလဲမှု",
@@ -2498,15 +2498,15 @@
         },
         {
           "name": "CPI လချင်း",
-          "value": "+0.35%",
-          "points": -1,
-          "reason": "0.3% နှင့်အထက် (အပူလွန်)"
+          "value": "-0.08%",
+          "points": 1,
+          "reason": "0.1% နှင့်အောက် (အေးသွား)"
         }
       ],
       "note": "Rule-based ဖြစ်ပြီး Trading Signal မဟုတ်ပါ"
     },
     "difficulty_trend": "RISING"
   },
-  "updated_utc": "2026-12-10T13:44:11Z",
+  "updated_utc": "2026-12-10T15:43:20Z",
   "errors": {}
 }
