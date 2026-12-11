@@ -1,7 +1,7 @@
 {
   "price": {
-    "usd": 46711,
-    "change_24h_pct": -2.876918579294605,
+    "usd": 46285,
+    "change_24h_pct": -2.2771219547248007,
     "source": "CoinGecko"
   },
   "fng": {
@@ -11,27 +11,27 @@
     "source": "Alternative.me"
   },
   "network": {
-    "height": 979686,
+    "height": 979694,
     "difficulty": 145088938867954.3,
-    "hashrate_ehs": 964.131426077241,
+    "hashrate_ehs": 958.4339227422795,
     "last_retarget_pct": 7.61371412391162,
-    "next_retarget_est_pct": -6.706151003380922,
-    "blocks_to_retarget": 90,
+    "next_retarget_est_pct": -6.868694485198867,
+    "blocks_to_retarget": 82,
     "source": "mempool.space"
   },
   "stablecoins": {
-    "total_usd": 280553955564.04,
-    "change_7d_usd": 1045737247.039978,
-    "change_7d_pct": 0.37413470463826254,
-    "change_30d_usd": -7646125427.960022,
-    "change_30d_pct": -2.653061512558099,
+    "total_usd": 280559694616.03,
+    "change_7d_usd": 1051476299.0300293,
+    "change_7d_pct": 0.37618797234702894,
+    "change_30d_usd": -7640386375.969971,
+    "change_30d_pct": -2.651070169609722,
     "source": "DefiLlama"
   },
   "macro": {
-    "fed_change_6m_pp": 0.25,
-    "fed_upper": 4.0,
-    "fed_lower": 3.75,
-    "fed_date": "2026-12-09",
+    "fed_change_6m_pp": 0.5,
+    "fed_upper": 4.25,
+    "fed_lower": 4.0,
+    "fed_date": "2026-12-11",
     "us10y": 4.92,
     "us10y_date": "2026-12-09",
     "cpi_mom_pct": -0.08296886297098904,
@@ -77,10 +77,10 @@
     "generated": "2026-12-11"
   },
   "derivs": {
-    "funding_8h_pct": -0.00237630539426,
-    "oi_btc": 30608.483600000098,
+    "funding_8h_pct": 0.00087193931601,
+    "oi_btc": 30246.755500000098,
     "exchange": "OKX BTC-USDT-SWAP",
-    "oi_usd": 1429752877.4396045
+    "oi_usd": 1399971078.3175044
   },
   "series": {
     "price": [
@@ -442,7 +442,7 @@
       ],
       [
         "2026-12-11",
-        46783
+        46294
       ]
     ],
     "fng": [
@@ -2112,7 +2112,7 @@
       ],
       [
         "2026-12-11",
-        -0.0024
+        0.0009
       ]
     ],
     "oi_usd": [
@@ -2214,14 +2214,14 @@
       ],
       [
         "2026-12-11",
-        1.43
+        1.4
       ]
     ]
   },
   "supply": {
-    "circulating": 20124021.875,
+    "circulating": 20124046.875,
     "daily_issuance": 450.0,
-    "annual_inflation_pct": 0.8161887371234036,
+    "annual_inflation_pct": 0.8161877231763306,
     "note": "calculated from block height"
   },
   "manual": {
@@ -2494,7 +2494,7 @@
       "parts": [
         {
           "name": "Fed 6 လ ပြောင်းလဲမှု",
-          "value": "+0.25 pp",
+          "value": "+0.50 pp",
           "points": -1,
           "reason": "အတိုးနှုန်း တိုးနေ (Tightening)"
         },
@@ -2515,6 +2515,6 @@
     },
     "difficulty_trend": "RISING"
   },
-  "updated_utc": "2026-12-11T13:32:34Z",
+  "updated_utc": "2026-12-11T15:34:32Z",
   "errors": {}
 }
