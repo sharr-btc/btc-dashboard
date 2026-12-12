@@ -1,7 +1,7 @@
 {
   "price": {
-    "usd": 47818,
-    "change_24h_pct": 2.8306072890179856,
+    "usd": 47978,
+    "change_24h_pct": 2.946437848971315,
     "source": "CoinGecko"
   },
   "fng": {
@@ -11,20 +11,20 @@
     "source": "Alternative.me"
   },
   "network": {
-    "height": 979869,
+    "height": 979877,
     "difficulty": 134676186573113.9,
-    "hashrate_ehs": 967.7767296263569,
+    "hashrate_ehs": 964.6288623071813,
     "last_retarget_pct": -7.176806430652192,
-    "next_retarget_est_pct": 1.2499690039895262,
-    "blocks_to_retarget": 1923,
+    "next_retarget_est_pct": 0.9996899134111281,
+    "blocks_to_retarget": 1915,
     "source": "mempool.space"
   },
   "stablecoins": {
-    "total_usd": 280845860195.9,
-    "change_7d_usd": 1933612043.9000244,
-    "change_7d_pct": 0.6932689606539816,
-    "change_30d_usd": -6933753851.099976,
-    "change_30d_pct": -2.409397161109389,
+    "total_usd": 280854948577.94,
+    "change_7d_usd": 1942700425.9400024,
+    "change_7d_pct": 0.6965274701314947,
+    "change_30d_usd": -6924665469.059998,
+    "change_30d_pct": -2.406239056227612,
     "source": "DefiLlama"
   },
   "macro": {
@@ -77,10 +77,10 @@
     "generated": "2026-12-12"
   },
   "derivs": {
-    "funding_8h_pct": -0.0031233942789999996,
-    "oi_btc": 33045.160700000146,
+    "funding_8h_pct": -0.00261091739508,
+    "oi_btc": 32918.35550000012,
     "exchange": "OKX BTC-USDT-SWAP",
-    "oi_usd": 1580153494.352607
+    "oi_usd": 1579356860.1790059
   },
   "series": {
     "price": [
@@ -442,7 +442,7 @@
       ],
       [
         "2026-12-12",
-        47819
+        47969
       ]
     ],
     "fng": [
@@ -1512,7 +1512,7 @@
       ],
       [
         "2026-12-12",
-        280.8
+        280.9
       ]
     ],
     "y10": [
@@ -2116,7 +2116,7 @@
       ],
       [
         "2026-12-12",
-        -0.0031
+        -0.0026
       ]
     ],
     "oi_usd": [
@@ -2227,9 +2227,9 @@
     ]
   },
   "supply": {
-    "circulating": 20124593.75,
+    "circulating": 20124618.75,
     "daily_issuance": 450.0,
-    "annual_inflation_pct": 0.8161655437143917,
+    "annual_inflation_pct": 0.8161645298249439,
     "note": "calculated from block height"
   },
   "manual": {
@@ -2523,6 +2523,6 @@
     },
     "difficulty_trend": "EASING"
   },
-  "updated_utc": "2026-12-12T20:59:56Z",
+  "updated_utc": "2026-12-12T22:08:58Z",
   "errors": {}
 }
