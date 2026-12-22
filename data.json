@@ -1,7 +1,7 @@
 {
   "price": {
-    "usd": 45681,
-    "change_24h_pct": 0.2882997233806367,
+    "usd": 45548,
+    "change_24h_pct": 0.9605461861951752,
     "source": "CoinGecko"
   },
   "fng": {
@@ -11,21 +11,20 @@
     "source": "Alternative.me"
   },
   "network": {
-    "height": 981108,
+    "height": 981164,
     "difficulty": 134676186573113.9,
-    "hashrate_ehs": 885.3262843746224,
+    "hashrate_ehs": 863.2683990779003,
     "last_retarget_pct": -7.176806430652192,
-    "next_retarget_est_pct": -3.9100373042428305,
-    "blocks_to_retarget": 684,
-    "source": "mempool.space",
-    "stale": true
+    "next_retarget_est_pct": -5.139689603951947,
+    "blocks_to_retarget": 628,
+    "source": "mempool.space"
   },
   "stablecoins": {
-    "total_usd": 278897081428.22,
-    "change_7d_usd": -1791028475.7800293,
-    "change_7d_pct": -0.6380849108259665,
-    "change_30d_usd": -2731630850.7800293,
-    "change_30d_pct": -0.9699404683120147,
+    "total_usd": 278886387382.65,
+    "change_7d_usd": -1801722521.3499756,
+    "change_7d_pct": -0.6418948497555507,
+    "change_30d_usd": -2742324896.3499756,
+    "change_30d_pct": -0.9737376825532077,
     "source": "DefiLlama"
   },
   "macro": {
@@ -78,10 +77,10 @@
     "generated": "2026-12-22"
   },
   "derivs": {
-    "funding_8h_pct": 0.00244008589871,
-    "oi_btc": 31188.872500000114,
+    "funding_8h_pct": 0.0048587390926099995,
+    "oi_btc": 31762.08430000016,
     "exchange": "OKX BTC-USDT-SWAP",
-    "oi_usd": 1424738884.6725051
+    "oi_usd": 1446699415.6964073
   },
   "series": {
     "price": [
@@ -443,7 +442,7 @@
       ],
       [
         "2026-12-22",
-        45779
+        45541
       ]
     ],
     "fng": [
@@ -810,10 +809,6 @@
     ],
     "hashrate": [
       [
-        "2026-09-28",
-        935
-      ],
-      [
         "2026-09-29",
         950
       ],
@@ -1148,6 +1143,10 @@
       [
         "2026-12-21",
         897
+      ],
+      [
+        "2026-12-22",
+        870
       ]
     ],
     "stablecoins": [
@@ -2161,7 +2160,7 @@
       ],
       [
         "2026-12-22",
-        0.0024
+        0.0049
       ]
     ],
     "oi_usd": [
@@ -2307,14 +2306,14 @@
       ],
       [
         "2026-12-22",
-        1.42
+        1.45
       ]
     ]
   },
   "supply": {
-    "circulating": 20128465.625,
+    "circulating": 20128640.625,
     "daily_issuance": 450.0,
-    "annual_inflation_pct": 0.8160085475963844,
+    "annual_inflation_pct": 0.8160014531532728,
     "note": "calculated from block height"
   },
   "manual": {
@@ -2608,9 +2607,6 @@
     },
     "difficulty_trend": "EASING"
   },
-  "updated_utc": "2026-12-22T04:11:50Z",
-  "errors": {
-    "network": "URLError: <urlopen error [Errno 101] Network is unreachable>",
-    "series_hashrate": "URLError: <urlopen error [Errno 101] Network is unreachable>"
-  }
+  "updated_utc": "2026-12-22T11:19:19Z",
+  "errors": {}
 }
