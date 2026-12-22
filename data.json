@@ -1,13 +1,13 @@
 {
   "price": {
-    "usd": 44964,
-    "change_24h_pct": -2.8913550572081435,
+    "usd": 45681,
+    "change_24h_pct": 0.2882997233806367,
     "source": "CoinGecko"
   },
   "fng": {
-    "value": 14,
+    "value": 12,
     "label": "Extreme Fear",
-    "previous": 13,
+    "previous": 14,
     "source": "Alternative.me"
   },
   "network": {
@@ -17,14 +17,15 @@
     "last_retarget_pct": -7.176806430652192,
     "next_retarget_est_pct": -3.9100373042428305,
     "blocks_to_retarget": 684,
-    "source": "mempool.space"
+    "source": "mempool.space",
+    "stale": true
   },
   "stablecoins": {
-    "total_usd": 279075717144.86,
-    "change_7d_usd": -1984169579.1400146,
-    "change_7d_pct": -0.7059597163676592,
-    "change_30d_usd": -2574321992.1400146,
-    "change_30d_pct": -0.9140144272757637,
+    "total_usd": 278897081428.22,
+    "change_7d_usd": -1791028475.7800293,
+    "change_7d_pct": -0.6380849108259665,
+    "change_30d_usd": -2731630850.7800293,
+    "change_30d_pct": -0.9699404683120147,
     "source": "DefiLlama"
   },
   "macro": {
@@ -74,20 +75,16 @@
       }
     ],
     "warnings": [],
-    "generated": "2026-12-21"
+    "generated": "2026-12-22"
   },
   "derivs": {
-    "funding_8h_pct": 0.00028305858639,
-    "oi_btc": 31269.64060000015,
+    "funding_8h_pct": 0.00244008589871,
+    "oi_btc": 31188.872500000114,
     "exchange": "OKX BTC-USDT-SWAP",
-    "oi_usd": 1406008119.9384067
+    "oi_usd": 1424738884.6725051
   },
   "series": {
     "price": [
-      [
-        "2026-09-23",
-        86183
-      ],
       [
         "2026-09-24",
         84382
@@ -442,14 +439,14 @@
       ],
       [
         "2026-12-21",
-        44964
+        46416
+      ],
+      [
+        "2026-12-22",
+        45779
       ]
     ],
     "fng": [
-      [
-        "2026-09-23",
-        71
-      ],
       [
         "2026-09-24",
         71
@@ -805,6 +802,10 @@
       [
         "2026-12-21",
         14
+      ],
+      [
+        "2026-12-22",
+        12
       ]
     ],
     "hashrate": [
@@ -1150,10 +1151,6 @@
       ]
     ],
     "stablecoins": [
-      [
-        "2026-09-22",
-        300.9
-      ],
       [
         "2026-09-23",
         301.3
@@ -1513,6 +1510,10 @@
       [
         "2026-12-21",
         279.1
+      ],
+      [
+        "2026-12-22",
+        278.9
       ]
     ],
     "y10": [
@@ -2157,6 +2158,10 @@
       [
         "2026-12-21",
         0.0003
+      ],
+      [
+        "2026-12-22",
+        0.0024
       ]
     ],
     "oi_usd": [
@@ -2299,6 +2304,10 @@
       [
         "2026-12-21",
         1.41
+      ],
+      [
+        "2026-12-22",
+        1.42
       ]
     ]
   },
@@ -2599,6 +2608,9 @@
     },
     "difficulty_trend": "EASING"
   },
-  "updated_utc": "2026-12-21T22:29:13Z",
-  "errors": {}
+  "updated_utc": "2026-12-22T04:11:50Z",
+  "errors": {
+    "network": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+    "series_hashrate": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+  }
 }
